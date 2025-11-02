@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylee.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylee">
+    <title>Notes</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="containerSection">
+            <div class="sidebar">
+                <div class="sidebarHeader">
+                    <div class="headerTitle">
+                        <h1>Мои Заметки</h1>
+                    </div>
+                    <div class="addNoteButton">
+                        <button id="addNoteButton" class="addNoteButtonItem">
+                            Новая заметка
+                        </button>
+                    </div>
+                </div>
+                <div class="labels">
+                    <div class="labelsItems">
+                        <span class="labelsTitle">Теги</span>
+                        <ul id="labelsList" class="labelsList">
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="contentArea">
+                <div class="searchBlock">
+                    <div class="searchBlockItem">
+                        <input type="text" placeholder="Поиск" id="searchInput">
+                        <button id="searchButton"><img src="Frame 8.png" alt="Поиск"></button>
+                    </div>
+                </div>
+
+                <div class="notesSection">
+                    <div class="notesContainer" id="notesList">
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="overlayHidden" id="popupOverlay">
+            <div class="popupModal">
+                <button class="popupClose" id="popupCloseButton">X</button>
+                <form id="popupForm" class="popupForm">
+                    <input type="text" class="popupInput" placeholder="Заголовок" id="popupTitle">
+                    <select class="popupSelect" name="select" id="popupSelect">
+                    </select>
+                    <button id="popupSaveButton" class="popupSaveButton">Сохранить</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</body>
+<script src="/script.js" defer></script>
+</body>
+
+</html>

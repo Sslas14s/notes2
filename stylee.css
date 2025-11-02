@@ -1,0 +1,264 @@
+* {
+    font-family: inter;
+}
+
+.container {
+    display: grid;
+    align-self: center;
+    justify-self: center;
+    width: 1000px;
+    height: 932px;
+    border: 1px solid #6788a8;
+    border-radius: 20px;
+    background-color: #eaedf0
+}
+
+.containerSection {
+    display: grid;
+    grid-template-columns: 370px 1fr;
+}
+
+.sidebar {
+    display: grid;
+    border-right: 1px solid #D8D9DA;
+    max-height: 120px;
+}
+
+.headerTitle {
+    text-align: center;
+    margin-top: 38px;
+}
+
+.addNoteButton {
+    display: grid;
+    justify-content: center;
+    justify-self: center;
+    margin-top: 53px;
+}
+
+.addNoteButtonItem:hover {
+    cursor: pointer;
+}
+
+.addNoteButtonItem {
+    background-color: #4499FF;
+    width: 300px;
+    height: 60px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 25px;
+}
+
+.labels {
+    margin-top: 53px;
+}
+
+.labelsTitle {
+    font-size: 30px;
+    margin-left: 30px;
+}
+
+.labelsItem {
+    font-size: 25px;
+}
+
+.labelsItems {
+    display: grid;
+
+}
+
+ul {
+    list-style-type: none;
+    margin-left: 20px;
+}
+
+.labelsButton {
+    margin-right: 40px;
+    font-size: 25px;
+    padding: 12px;
+}
+
+.labelsList>button {
+    background-color: white;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 53px;
+    text-align: left;
+}
+
+.labelsList>.labelsButton:hover {
+    cursor: pointer;
+    background-color:#4499FF;
+    border-radius: 10px;
+    width: 90px;
+}
+
+.contentArea {
+    border-left: 1px solid #F0F0F0;
+}
+
+.searchBlockItem>input {
+    width: 512px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #FCFCFD;
+    border: 1px solid #E3E3E2;
+    font-size: 20px;
+}
+
+.searchBlockItem>button {
+    height: 50px;
+    width: 50px;
+    border: none;
+    background-color: #4499FF;
+    border-radius: 10px;
+}
+
+.searchBlockItem>button:hover {
+    cursor: pointer;
+}
+
+.searchBlockItem {
+    display: flex;
+    gap: 11px;
+    justify-content: center;
+    margin-top: 36px;
+}
+
+.notesContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 53px;
+    justify-self: center;
+}
+
+.notesContainerItem {
+    width: 573px;
+    height: 113px;
+    border: 1px solid #E3E2E5;
+    border-radius: 10px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.noteTitle {
+    font-size: 30px;
+    font-weight: 700;
+    align-self: flex-start;
+    overflow: fit-content;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.noteTag {
+    font-size: 15px;
+    position: absolute;
+    align-self: flex-end;
+    margin-right: 20px;
+    margin-top: 20px;
+    background-color: #F5F7F7;
+    padding: 5px;
+    border-radius: 10px;
+    width: 84px;
+    height: 28px;
+    text-align: center;
+}
+
+.noteDate {
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+
+.overlayHidden {
+    background-color: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    right: 0;
+    left: 0;
+}
+
+.overlayVisible {
+    background-color: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    right: 0;
+    left: 0;
+}
+
+.popupModal {
+    background: white;
+    width: 600px;
+    height: 220px;
+    padding: 30px;
+    position: relative;
+    border-radius: 20px;
+}
+
+.popupClose {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: #4499FF;
+    color: white;
+    border: none;
+    right: 0;
+    top: 0;
+    border-radius: 10px 20px 0 10px;
+}
+
+.popupForm {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.popupInput {
+    border-radius: 10px;
+    border: 1px solid #D8D9DA;
+    padding: 10px;
+    font-size: 15px;
+}
+
+.popupSelect {
+    border-radius: 10px;
+    border: 1px solid #D8D9DA;
+    padding: 10px;
+    font-size: 15px;
+}
+
+.popupSaveButton {
+    background: #4499FF;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 5px;
+}
+
+.popupDeleteButton {
+    background: red;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 5px;
+}
+
+.popupSaveButton:hover {
+    cursor: pointer;
+}
